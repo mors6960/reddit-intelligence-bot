@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment variables — never commit secrets
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PDF files
+*.pdf
+
+# Claude / AI standards files
+CLAUDE.md
+claude/
+
+# Runtime
+pids/
+*.pid
+*.seed
